@@ -1,0 +1,6 @@
+{:brace true,
+ :comma false,
+ :empty false,
+ :open-brace false,
+ :semicolon true,
+ :trailing-space true}

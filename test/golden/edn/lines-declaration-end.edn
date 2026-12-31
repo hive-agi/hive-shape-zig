@@ -1,0 +1,8 @@
+{:brace-in-a-string 1,
+ :braced 3,
+ :multi-line-call-inside-a-fn 5,
+ :nested 5,
+ :one-liner 1,
+ :out-of-range nil,
+ :parenthesised-continuation 3,
+ :unterminated nil}

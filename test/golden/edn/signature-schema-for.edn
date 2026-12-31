@@ -1,0 +1,11 @@
+{:arbitrary-width :any,
+ :bool :boolean,
+ :byte-slice :string,
+ :float :double,
+ :optional :any,
+ :padded :int,
+ :pointer :any,
+ :signed :int,
+ :unsigned [:int {:min 0}],
+ :usize [:int {:min 0}],
+ :void :any}

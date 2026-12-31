@@ -1,0 +1,22 @@
+/local.deps.edn
+/.cpcache/
+/target/
+/.clj-kondo/
+/.lsp/
+
+# Zig build output, anywhere in the tree. The golden module under
+# test/golden/zigmod builds in place.
+zig-cache/
+.zig-cache/
+zig-out/
+
+# Compiled helpers. Both are BUILT FROM the .zig source beside them:
+# resources/zigast/ast.zig is compiled on first use into ~/.cache/hive-shape-zig
+# keyed by its own digest, and dev/zigast/census.zig is a dev tool. Committing
+# either would ship a host-specific binary that the digest cache then ignores.
+/resources/zigast/ast
+/dev/zigast/census
+*.o
+
+# nREPL writes this when a session is spawned in the project.
+.nrepl-port

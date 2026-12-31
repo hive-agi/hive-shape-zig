@@ -1,0 +1,7 @@
+{:absolute "src/abs.zig",
+ :bare-name "src/std",
+ :child "src/util/a.zig",
+ :climbs-out nil,
+ :parent "src/store.zig",
+ :root-file "store.zig",
+ :sibling "src/store.zig"}

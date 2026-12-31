@@ -1,0 +1,8 @@
+{:balanced 0,
+ :brace-in-a-comment 0,
+ :brace-in-a-string 0,
+ :closes -1,
+ :empty 0,
+ :escaped-quote 0,
+ :opens 1,
+ :plain 0}

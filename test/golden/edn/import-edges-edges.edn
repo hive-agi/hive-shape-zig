@@ -1,0 +1,10 @@
+{:binding-not-a-node [],
+ :nested-target
+ [{:from "src.main/store", :to "src.util.a", :rel :imports, :line 2}],
+ :nothing [],
+ :parent-target
+ [{:from "src.util.a/b", :to "src.store", :rel :imports, :line 1}],
+ :sibling
+ [{:from "src.main/store", :to "src.store", :rel :imports, :line 2}],
+ :std-is-not-an-edge [],
+ :unindexed-target []}

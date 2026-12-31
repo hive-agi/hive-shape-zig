@@ -1,0 +1,7 @@
+{:before-start "",
+ :empty-source "",
+ :inverted "",
+ :middle "b\nc",
+ :past-end "a\nb",
+ :single "b",
+ :whole "a\nb\nc"}

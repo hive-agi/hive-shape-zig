@@ -1,0 +1,5 @@
+{:lib      io.github.hive-agi/hive-shape-zig
+ :minor    1
+ :license  {:name "LicenseRef-MITNC-1.1" :url "https://github.com/the-shop/mitnc/blob/v1.1/LICENSE"}
+ :scm-url  "https://github.com/hive-agi/hive-shape-zig"
+ :src-dirs ["src" "resources"] :publish  :clojars}

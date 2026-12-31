@@ -1,0 +1,15 @@
+{:addon/id           "hive.shape.zig"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-shape-zig.zig-init"
+ :addon/init-fn      "addon-ctor"
+ :addon/dependencies #{"hive.shape"}
+ :addon/requires-capabilities #{:shape/lang-tiers}
+ :addon/capabilities #{:shape/lang-tier :health-reporting}
+ :addon/description  "The Zig language tier: a form vocabulary derived from std.zig.Ast, malli value objects and a `zig fmt`-verified renderer, registered into hive-shape's tier registry, sourced from hive-shape-zig"
+ ;; :experimental, not :beta. The tier conforms at all three TCK rungs, but
+ ;; parse promotes 0% of declarations to form data, so a consumer gets bytes
+ ;; rather than structure. :alpha is not a legal value here; the manifest
+ ;; enum is :beta | :dormant | :experimental | :stable.
+ :addon/maturity :experimental
+ :addon/trust-class :foss}

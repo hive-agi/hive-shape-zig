@@ -1,0 +1,7 @@
+{:project-id "hive-shape-zig"
+ :parent "hive"
+ :description "The Zig half of the shape substrate: Zig-as-data. Form vocabulary derived from std.zig.Ast, malli value objects, and a renderer whose oracle is `zig fmt`. Leaf lib: depends on hive-shape, never on hive-carto."
+ :language :clojure
+ :type :library
+ :tags ["hive-shape" "zig" "polyglot" "emit" "codegen" "leaf-lib"]
+ :carto {:source-roots ["dev" "resources" "src" "test"]}}
