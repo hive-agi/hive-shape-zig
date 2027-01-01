@@ -1,5 +1,14 @@
 # hive-shape-zig
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-shape-zig.svg)](https://clojars.org/io.github.hive-agi/hive-shape-zig)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-shape-zig)](https://cljdoc.org/d/io.github.hive-agi/hive-shape-zig/CURRENT)
+[![CI](https://github.com/hive-agi/hive-shape-zig/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-shape-zig/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 The Zig half of the shape substrate: **Zig-as-data**. A form vocabulary derived
 from `std.zig.Ast`, malli value objects for every kind, and a renderer whose
 oracle is `zig fmt`.
